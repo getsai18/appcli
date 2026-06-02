@@ -1,5 +1,7 @@
 [build]
-  command   = "npm run build"
+  # Los íconos PNG ya están generados y commiteados al repo.
+  # Solo se necesita vite build en CI para evitar fallos de dependencias nativas.
+  command   = "vite build"
   publish   = "dist"
 
 [build.environment]
